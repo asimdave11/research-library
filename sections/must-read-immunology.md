@@ -2,12 +2,13 @@
 
 _T cell biology, exhaustion and tumor immunology, plus foundational immunology._
 
-**40 papers** · newest first · ⭐ review · 📘 preprint · 📗 book or chapter · titles link to the paper (DOI or PubMed)
+**41 papers** · newest first · ⭐ review · 📘 preprint · 📗 book or chapter · titles link to the paper (DOI or PubMed)
 
 [← Back to library](../README.md)
 
 | Year | Paper | Authors | Journal |
 |---|---|---|---|
+| 2025 | ⭐ [Immune evasion in cancer: mechanisms and cutting-edge therapeutic approaches](https://doi.org/10.1038/s41392-025-02280-1) | Tufail M, Jiang CH, Li N | Signal transduction and targeted therapy |
 | 2020 | ⭐ [CD8+ T cell states in human cancer: insights from single-cell analysis](https://doi.org/10.1038/s41568-019-0235-4) | van der Leun AM, Thommen DS, Schumacher TN | Nature reviews. Cancer |
 | 2019 | ⭐ [CD8 T Cell Exhaustion During Chronic Viral Infection and Cancer](https://doi.org/10.1146/annurev-immunol-041015-055318) | McLane LM, Abdel-Hakeem MS, Wherry EJ | Annual review of immunology |
 | 2019 | ⭐ [Defining 'T cell exhaustion'](https://doi.org/10.1038/s41577-019-0221-9) | Blank CU, Haining WN … Zehn D | Nature reviews. Immunology |

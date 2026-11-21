@@ -2,7 +2,7 @@
 
 A curated reading list in population genetics, protein biophysics and immunology, kept in [JabRef](https://www.jabref.org/) and updated automatically every week.
 
-**503 papers** · last updated 2026-11-14 · **[Open the searchable library →](https://asimdave11.github.io/research-library/)**
+**504 papers** · last updated 2026-11-19 · **[Open the searchable library →](https://asimdave11.github.io/research-library/)**
 
 ## Sections
 
@@ -10,7 +10,7 @@ A curated reading list in population genetics, protein biophysics and immunology
 |---|---:|---|
 | [Must Read · Population genetics](sections/must-read-popgen.md) | 60 | Foundational and recent papers in population genetics: neutral theory, coalescent, selection, demography, admixture, ancient DNA. |
 | [Must Read · Proteins](sections/must-read-proteins.md) | 38 | Physical principles of proteins: hydrophobicity, electrostatics, folding, disorder, membranes, simulation. |
-| [Must Read · Immunology](sections/must-read-immunology.md) | 40 | T cell biology, exhaustion and tumor immunology, plus foundational immunology. |
+| [Must Read · Immunology](sections/must-read-immunology.md) | 41 | T cell biology, exhaustion and tumor immunology, plus foundational immunology. |
 | [popgen-protein](sections/popgen-protein.md) | 56 | Where protein biophysics meets population genetics: protein properties used to understand variation, selection and constraint. |
 | [Brannigan Lab](sections/brannigan-lab.md) | 55 | Grace Brannigan (first/last author) and Matthew E. B. Hansen (any position). |
 | [Schietinger Lab](sections/schietinger-lab.md) | 20 | Andrea Schietinger as first or last author. |
